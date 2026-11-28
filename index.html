@@ -53,10 +53,11 @@ section{padding:96px 0;position:relative}
 .btn.alt:hover{border-color:var(--green);background:var(--glass-input)}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 
-/* Official Brand Logo Lockup Styling */
-.brand{display:inline-flex;align-items:center;text-decoration:none}
-.brand-logo-img{height:50px;width:auto;display:block;object-fit:contain;transition:transform .22s ease}
-.brand:hover .brand-logo-img{transform:scale(1.03)}
+/* Official Brand Logo Lockup Styling with 15% opacity background */
+.brand{display:inline-flex;align-items:center;text-decoration:none;background:rgba(22,163,74,.15);border:1px solid rgba(22,163,74,.25);padding:5px 12px;border-radius:14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .22s ease,background .22s ease,border-color .22s ease}
+.brand:hover{background:rgba(22,163,74,.22);transform:scale(1.02)}
+:root[data-theme="dark"] .brand{background:rgba(34,197,94,.15);border-color:rgba(74,222,128,.28)}
+.brand-logo-img{height:46px;width:auto;display:block;object-fit:contain}
 .logo-dark{display:none}
 .logo-light{display:block}
 :root[data-theme="dark"] .logo-light{display:none}
@@ -65,9 +66,10 @@ section{padding:96px 0;position:relative}
   :root:not([data-theme="light"]) .logo-light{display:none}
   :root:not([data-theme="light"]) .logo-dark{display:block}
 }
-@media (max-width:560px){
-  .brand-logo-img{height:40px}
-}
+
+/* Background Logo Watermark with 15% opacity */
+.hero-watermark{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);width:min(680px,90vw);opacity:0.15;pointer-events:none;z-index:1;user-select:none;transition:opacity .3s ease}
+.hero-watermark img{width:100%;height:auto;display:block;object-fit:contain}
 
 /* 1. Apple-Style Minimal Splash Preloader with Official URDRIVER Logo */
 #preloader{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at 50% 38%,rgba(22,163,74,.14),transparent 54%),#070D19;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transition:opacity .7s cubic-bezier(.16,1,.3,1),visibility .7s ease}
@@ -243,17 +245,38 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
 @media (max-width:920px){
   nav ul{display:none}
   .menu-btn{display:grid}
+  .nav .btn{display:none}
   .hero .wrap,.two,.visual-banner{grid-template-columns:1fr;gap:32px}
   .trust .wrap{grid-template-columns:1fr 1fr}
   .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
   .road-item{grid-template-columns:1fr;gap:8px}
-  section{padding:68px 0}
+  section{padding:58px 0}
 }
-@media (max-width:560px){
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .nav{height:64px;gap:10px}
+  .brand{padding:4px 8px;border-radius:10px}
+  .brand-logo-img{height:34px}
+  .hero{padding:42px 0 54px}
+  .hero .wrap{gap:28px}
+  .hero-watermark{width:92vw;top:32%}
+  .status{font-size:.78rem;padding:6px 12px;margin-bottom:16px;max-width:100%}
+  h1{font-size:clamp(1.75rem,7.5vw,2.4rem);line-height:1.18;margin-bottom:12px}
+  .lead{font-size:1.02rem;line-height:1.52;margin-bottom:20px}
+  .cta{display:grid;grid-template-columns:1fr;gap:10px;width:100%}
+  .cta .btn{width:100%;padding:13px 20px;text-align:center}
+  .hero-badges{display:grid;grid-template-columns:1fr;gap:8px;width:100%}
+  .hero-badges span{width:100%}
+  .panel{padding:20px 16px;border-radius:20px}
+  .fleet-tabs{gap:4px}
+  .fleet-tab{font-size:.72rem;padding:6px 2px}
   .row,.footer-grid{grid-template-columns:1fr}
-  .trust .wrap{grid-template-columns:1fr}
+  .trust .wrap{grid-template-columns:1fr;gap:18px}
   .fleet-stage{grid-template-columns:1fr}
   .studio-car-render{width:100%;justify-content:flex-start}
+  .form-actions{display:grid;grid-template-columns:1fr;gap:10px}
+  .form-actions .btn{width:100%}
+  .footer-bottom{flex-direction:column;text-align:center;gap:12px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -318,12 +341,20 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
     <li><a href="#roadmap" onclick="closeDrawer()">Roadmap</a></li>
     <li><a href="#contact" onclick="closeDrawer()">Contact &amp; Early Access</a></li>
   </ul>
+  <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--line)">
+    <a class="btn" style="width:100%" href="#contact" onclick="closeDrawer()">Notify me at launch</a>
+  </div>
 </div>
 </header>
 
 <main id="top">
 <!-- 3. APPLE-INSPIRED HERO & STUDIO VEHICLE PANEL -->
 <section class="hero">
+<!-- 15% Opacity Background Logo Watermark -->
+<div class="hero-watermark" aria-hidden="true">
+  <img src="assets/logo.png" alt="" class="logo-light">
+  <img src="assets/logo-dark.png" alt="" class="logo-dark">
+</div>
 <div class="wrap">
 <div>
 <div class="status"><span class="dot"></span>Pilot launching soon in Tamil Nadu &amp; Pondicherry</div>
