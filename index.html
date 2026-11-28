@@ -68,8 +68,8 @@ section{padding:96px 0;position:relative}
 }
 
 /* Background Logo Watermark with 15% opacity */
-.hero-watermark{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);width:min(820px,94vw);opacity:0.15;pointer-events:none;z-index:1;user-select:none;transition:opacity .3s ease}
-.hero-watermark img{width:100%;height:auto;display:block;object-fit:contain}
+.hero-watermark{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:min(520px,85vw);max-width:520px;aspect-ratio:1/1;opacity:0.15;pointer-events:none;z-index:1;user-select:none;transition:opacity .3s ease}
+.hero-watermark img{width:100%;height:100%;object-fit:contain;display:block}
 
 /* 1. Apple-Style Minimal Splash Preloader with Official URDRIVER Logo */
 #preloader{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at 50% 38%,rgba(22,163,74,.14),transparent 54%),#070D19;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transition:opacity .7s cubic-bezier(.16,1,.3,1),visibility .7s ease}
@@ -259,7 +259,7 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
   .brand-logo-img{height:44px}
   .hero{padding:42px 0 54px}
   .hero .wrap{gap:28px}
-  .hero-watermark{width:92vw;top:32%}
+  .hero-watermark{width:min(360px,80vw);top:34%}
   .status{font-size:.78rem;padding:6px 12px;margin-bottom:16px;max-width:100%}
   h1{font-size:clamp(1.75rem,7.5vw,2.4rem);line-height:1.18;margin-bottom:12px}
   .lead{font-size:1.02rem;line-height:1.52;margin-bottom:20px}
@@ -350,10 +350,10 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
 <main id="top">
 <!-- 3. APPLE-INSPIRED HERO & STUDIO VEHICLE PANEL -->
 <section class="hero">
-<!-- 15% Opacity Background Logo Watermark -->
+<!-- 15% Opacity Background Circular Logo Watermark -->
 <div class="hero-watermark" aria-hidden="true">
-  <img src="assets/logo.png" alt="" class="logo-light">
-  <img src="assets/logo-dark.png" alt="" class="logo-dark">
+  <img src="assets/logo-only.png" alt="" class="logo-light">
+  <img src="assets/logo-only-dark.png" alt="" class="logo-dark">
 </div>
 <div class="wrap">
 <div>
