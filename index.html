@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>URDRIVER by SAIQ MOBILITY | Vetted drivers on demand in Tamil Nadu &amp; Pondicherry</title>
+<meta name="description" content="URDRIVER supplies vetted, professional drivers to individuals and businesses across Tamil Nadu and Pondicherry. Hourly, outstation, daily, one-way and round-trip.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/favicon-192.png">
+<link rel="shortcut icon" href="assets/favicon.png">
+<meta property="og:title" content="URDRIVER by SAIQ MOBILITY | Vetted drivers on demand">
+<meta property="og:description" content="URDRIVER supplies vetted, professional drivers across Tamil Nadu &amp; Pondicherry. Hourly, daily, outstation, round-trip and one-way drop.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F1E36;--navy2:#1A2D4D;--green:#16A34A;--green-bright:#22C55E;--green-d:#15803D;--bg:#F5F7FA;--soft:rgba(255,255,255,.54);--ink:#0F1E36;--mute:#516079;--line:rgba(15,30,54,.09);--on-navy:#FFFFFF;--on-navy-m:#CBD5E1;--card:rgba(255,255,255,.72);--glass-header:rgba(245,247,250,.76);--glass-rim:rgba(255,255,255,.92);--glass-input:rgba(255,255,255,.82);--shadow:0 20px 44px -16px rgba(15,30,54,.09),inset 0 1px 0 rgba(255,255,255,.92);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#080F1E;--soft:rgba(15,30,54,.48);--ink:#F8FAFC;--mute:#94A3B8;--line:rgba(255,255,255,.11);--card:rgba(20,34,62,.62);--glass-header:rgba(8,15,30,.76);--glass-rim:rgba(255,255,255,.14);--glass-input:rgba(12,22,42,.72);--navy:#132442;--navy2:#1E355E;--green:#22C55E;--green-bright:#4ADE80;--shadow:0 24px 48px -14px rgba(2,6,18,.65),inset 0 1px 0 rgba(255,255,255,.14);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#080F1E;--soft:rgba(15,30,54,.48);--ink:#F8FAFC;--mute:#94A3B8;--line:rgba(255,255,255,.11);--card:rgba(20,34,62,.62);--glass-header:rgba(8,15,30,.76);--glass-rim:rgba(255,255,255,.14);--glass-input:rgba(12,22,42,.72);--navy:#132442;--navy2:#1E355E;--green:#22C55E;--green-bright:#4ADE80;--shadow:0 24px 48px -14px rgba(2,6,18,.65),inset 0 1px 0 rgba(255,255,255,.14);color-scheme:dark}
+
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 -apple-system,BlinkMacSystemFont,"Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;transition:background-color .3s ease,color .3s ease}
+
+/* Subtle Apple-Grade Ambient Mesh Lighting */
+.ambient-mesh{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(100px);opacity:.42;animation:orbFloat 22s ease-in-out infinite alternate}
+.orb-1{width:620px;height:620px;top:-160px;right:-110px;background:radial-gradient(circle,rgba(22,163,74,.38),rgba(56,189,248,.14) 65%,transparent)}
+.orb-2{width:680px;height:680px;top:38%;left:-220px;background:radial-gradient(circle,rgba(15,30,54,.24),rgba(22,163,74,.18) 60%,transparent);animation-delay:-7s}
+.orb-3{width:560px;height:560px;bottom:-160px;right:8%;background:radial-gradient(circle,rgba(34,197,94,.26),rgba(14,165,233,.14) 62%,transparent);animation-delay:-13s}
+:root[data-theme="dark"] .orb{opacity:.52}
+@keyframes orbFloat{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(32px,-26px,0) scale(1.06)}}
+
+/* Apple-Style Editorial Typography */
+h1,h2,h3{font-family:Sora,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;line-height:1.14;margin:0 0 .48em;letter-spacing:-.028em}
+h1{font-size:clamp(2.25rem,5.2vw,3.75rem);font-weight:700}
+h2{font-size:clamp(1.75rem,3.6vw,2.6rem);font-weight:700}
+h3{font-size:1.12rem;font-weight:600;letter-spacing:-.015em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.soft{background:var(--soft);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lead{color:var(--mute);font-size:1.16rem;line-height:1.58}
+.eyebrow{display:inline-block;font:600 .8rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin-bottom:10px}
+
+/* Pill & Apple-Refined Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:980px;font:600 .96rem Sora,-apple-system,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.25);background:linear-gradient(180deg,var(--green-bright),var(--green));color:#fff;cursor:pointer;box-shadow:0 10px 24px -8px rgba(22,163,74,.5),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .22s cubic-bezier(.16,1,.3,1),filter .22s ease,box-shadow .22s ease}
+.btn:hover{filter:brightness(1.04);transform:translateY(-1.5px);box-shadow:0 14px 28px -8px rgba(22,163,74,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn.alt{background:var(--card);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn.alt:hover{border-color:var(--green);background:var(--glass-input)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+
+/* Official Brand Logo Lockup Styling */
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-wordmark{display:flex;flex-direction:column;line-height:1}
+.brand-title{font:700 1.24rem/1 Sora,-apple-system,sans-serif;letter-spacing:.03em;display:flex;align-items:center}
+.brand-ur{color:var(--ink)}
+.brand-driver{color:var(--green)}
+.brand-sub{font:600 .66rem/1 "Nunito Sans",sans-serif;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+
+/* 1. Apple-Style Minimal Splash Preloader with Official URDRIVER Logo */
+#preloader{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at 50% 38%,rgba(22,163,74,.14),transparent 54%),#070D19;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transition:opacity .7s cubic-bezier(.16,1,.3,1),visibility .7s ease}
+#preloader.hide{opacity:0;visibility:hidden;pointer-events:none}
+.loader-stage{width:100%;max-width:420px;text-align:center;padding:38px 28px;border-radius:28px;background:rgba(255,255,255,.04);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.12);box-shadow:0 32px 72px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.16)}
+.logo-emblem-wrap{position:relative;width:116px;height:116px;margin:0 auto 20px;display:grid;place-items:center}
+.logo-halo{position:absolute;inset:-8px;border-radius:50%;border:1.5px solid rgba(34,197,94,.35);animation:haloPulse 2.2s cubic-bezier(.16,1,.3,1) infinite}
+.logo-ring-draw{stroke-dasharray:290;stroke-dashoffset:290;animation:ringDraw 1.35s cubic-bezier(.22,1,.36,1) forwards}
+.logo-coupe-glide{opacity:0;transform:translateX(-10px);animation:coupeGlide .9s cubic-bezier(.16,1,.3,1) .35s forwards}
+.loader-wordmark{font:700 1.85rem/1 Sora,sans-serif;letter-spacing:.04em;margin-bottom:6px}
+.loader-wordmark .w-ur{color:#FFFFFF}
+.loader-wordmark .w-dr{color:#22C55E}
+.loader-sub{font:600 .74rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#94A3B8;margin-bottom:26px}
+.prog-track{width:220px;height:3px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin:0 auto 12px}
+.prog-fill{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,#16A34A,#4ADE80);transition:width .18s ease}
+.prog-caption{font:500 .8rem "Nunito Sans",sans-serif;color:#94A3B8;min-height:1.3em}
+.skip-btn{margin-top:18px;background:transparent;border:none;color:#64748B;font:600 .78rem Sora,sans-serif;cursor:pointer;padding:6px 12px;border-radius:99px;transition:color .2s ease}
+.skip-btn:hover{color:#fff}
+
+@keyframes ringDraw{to{stroke-dashoffset:0}}
+@keyframes coupeGlide{to{opacity:1;transform:translateX(0)}}
+@keyframes haloPulse{0%{transform:scale(.96);opacity:.65}70%{transform:scale(1.14);opacity:0}100%{transform:scale(1.14);opacity:0}}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.38);opacity:.6}}
+@keyframes routeDash{to{stroke-dashoffset:-24}}
+
+/* 2. Frosted Apple-Style Navigation Header */
+header{position:sticky;top:0;z-index:40;background:var(--glass-header);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid var(--line);box-shadow:inset 0 -1px 0 var(--glass-rim);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600;font-size:.9rem;color:var(--mute);padding:6px 2px;transition:color .2s ease}
+nav a:hover{color:var(--ink)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav .btn{padding:9px 18px;font-size:.86rem}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:inset 0 1px 0 var(--glass-rim);transition:border-color .2s ease,transform .2s ease}
+.icon-btn:hover{border-color:var(--green);transform:scale(1.04)}
+.menu-btn{display:none}
+.mobile-drawer{display:none;background:var(--glass-header);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border-bottom:1px solid var(--line);padding:14px 24px 22px}
+.mobile-drawer.open{display:block}
+.mobile-drawer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mobile-drawer a{display:block;padding:10px 12px;border-radius:12px;text-decoration:none;font-weight:600;color:var(--ink)}
+.mobile-drawer a:hover{background:var(--card);color:var(--green)}
+
+/* 3. Hero Section & Apple-Studio Glass Card */
+.hero{padding:76px 0 92px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center;position:relative;z-index:2}
+.status{display:inline-flex;align-items:center;gap:9px;background:var(--card);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid var(--line);border-radius:980px;padding:7px 16px;font-size:.84rem;font-weight:600;margin-bottom:22px;color:var(--ink);box-shadow:var(--shadow)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulseDot 1.8s ease-in-out infinite}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;font-size:.84rem;font-weight:600;color:var(--mute)}
+.hero-badges span{display:inline-flex;align-items:center;gap:6px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);padding:6px 13px;border-radius:980px}
+
+/* Dark Frosted Glass "Five ways to book" Panel */
+.panel{background:linear-gradient(160deg,rgba(15,30,54,.9),rgba(23,42,74,.84));backdrop-filter:blur(26px) saturate(185%);-webkit-backdrop-filter:blur(26px) saturate(185%);color:var(--on-navy);border-radius:26px;padding:28px;border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 30px 64px -16px rgba(7,13,25,.42);position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;top:-70px;right:-70px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,rgba(34,197,94,.28),transparent 70%);pointer-events:none}
+.panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.panel h3{color:#fff;font-size:1.22rem;margin:0}
+.stage-pill{font:700 .7rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.07em;padding:5px 12px;border-radius:980px;background:rgba(34,197,94,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#4ADE80;border:1px solid rgba(74,222,128,.38)}
+.panel li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.11);list-style:none;font-size:.95rem}
+.panel ul{margin:0;padding:0}
+.panel li span:first-child{font-weight:600;color:#F8FAFC}
+.panel li span:last-child{color:var(--on-navy-m);font-size:.89rem;text-align:right}
+
+/* Studio Vehicle Showcase inside Hero Panel (Replaces basic green wireframe) */
+.fleet-box{margin-top:20px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.04));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.14);border-radius:18px;padding:16px}
+.fleet-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px;background:rgba(7,13,25,.38);padding:4px;border-radius:12px;border:1px solid rgba(255,255,255,.08)}
+.fleet-tab{background:transparent;border:none;color:#94A3B8;font:600 .76rem Sora,sans-serif;padding:7px 4px;border-radius:9px;cursor:pointer;transition:all .22s ease}
+.fleet-tab:hover{color:#fff}
+.fleet-tab.active{background:linear-gradient(180deg,#22C55E,#16A34A);color:#fff;box-shadow:0 4px 12px rgba(22,163,74,.45)}
+.fleet-stage{display:grid;grid-template-columns:1fr 148px;align-items:center;gap:12px}
+.fleet-meta b{display:block;font:600 .98rem Sora,sans-serif;color:#fff}
+.fleet-meta span{display:block;font-size:.82rem;color:var(--on-navy-m);margin-top:3px;line-height:1.42}
+.trans-tags{display:flex;gap:6px;margin-top:9px}
+.trans-tags em{font-style:normal;font-size:.7rem;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:980px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);color:#E2E8F0}
+.studio-car-render{width:148px;height:68px;display:flex;align-items:center;justify-content:center;transition:opacity .25s ease,transform .25s ease}
+
+/* 4. Frosted Glass Trust Strip */
+.trust{background:linear-gradient(135deg,rgba(15,30,54,.94),rgba(23,42,74,.9));backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);color:var(--on-navy);padding:34px 0;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.trust-item{display:flex;align-items:flex-start;gap:13px}
+.trust-ico{width:40px;height:40px;border-radius:12px;background:rgba(34,197,94,.16);border:1px solid rgba(74,222,128,.34);color:#4ADE80;display:grid;place-items:center;flex-shrink:0;margin-top:2px}
+.trust b{display:block;font:600 .98rem Sora,sans-serif;color:#fff}
+.trust span{color:var(--on-navy-m);font-size:.88rem}
+
+/* 5. Apple-Grade Glass Bento Cards */
+.grid{display:grid;gap:22px}
+.g5{grid-template-columns:repeat(auto-fit,minmax(195px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(275px,1fr))}
+.card{background:var(--card);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow);transition:transform .28s cubic-bezier(.16,1,.3,1),border-color .28s ease,box-shadow .28s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(22,163,74,.45);box-shadow:0 26px 50px -16px rgba(15,30,54,.14),inset 0 1px 0 var(--glass-rim)}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.card-ico{width:46px;height:46px;border-radius:13px;background:rgba(22,163,74,.11);border:1px solid rgba(22,163,74,.24);color:var(--green);display:grid;place-items:center;margin-bottom:16px}
+
+/* Corridor & Checkmarks */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.illus-card{background:var(--card);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow);margin-top:24px}
+.route-line{stroke-dasharray:6 6;animation:routeDash 2.6s linear infinite}
+.ticks{list-style:none;margin:0;background:var(--card);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--line);border-radius:22px;padding:12px 26px;box-shadow:var(--shadow)}
+.ticks li{padding:14px 0 14px 34px;position:relative;border-bottom:1px solid var(--line)}
+.ticks li:last-child{border-bottom:none}
+.ticks li::before{content:"";position:absolute;left:4px;top:20px;width:14px;height:8px;border-left:2.8px solid var(--green);border-bottom:2.8px solid var(--green);transform:rotate(-45deg)}
+
+/* Visual Showcase Banner */
+.visual-banner{margin-top:42px;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.16);background:linear-gradient(140deg,rgba(15,30,54,.92),rgba(23,42,74,.86));backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);color:#fff;display:grid;grid-template-columns:1.05fr .95fr;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 28px 56px -18px rgba(7,13,25,.38)}
+.visual-banner-media{position:relative;min-height:260px;background:#080F1E;overflow:hidden}
+.visual-banner-media img{width:100%;height:100%;object-fit:cover;display:block;opacity:.86;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.visual-banner:hover .visual-banner-media img{transform:scale(1.04)}
+.visual-banner-body{padding:34px 36px;display:flex;flex-direction:column;justify-content:center}
+.visual-banner-body h3{color:#fff;font-size:1.35rem;margin-bottom:10px}
+.visual-banner-body p{color:var(--on-navy-m);font-size:.96rem;margin:0 0 20px}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.steps .card{counter-increment:s}
+.steps .card::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(180deg,var(--green-bright),var(--green));color:#fff;font:700 .98rem Sora;margin-bottom:16px;box-shadow:0 8px 18px -6px rgba(22,163,74,.55)}
+
+/* Dark Glass Business Section */
+.biz{background:radial-gradient(circle at 18% 18%,rgba(22,163,74,.2),transparent 46%),radial-gradient(circle at 86% 82%,rgba(56,189,248,.14),transparent 46%),#0B1426;color:var(--on-navy);border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+.biz h2,.biz h3{color:#fff}
+.biz .lead{color:var(--on-navy-m)}
+.biz .card{background:rgba(255,255,255,.06);backdrop-filter:blur(20px) saturate(175%);-webkit-backdrop-filter:blur(20px) saturate(175%);border:1px solid rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 20px 40px -16px rgba(2,6,18,.5)}
+.biz .card:hover{background:rgba(255,255,255,.1);border-color:rgba(74,222,128,.45)}
+.biz .card p{color:var(--on-navy-m)}
+.biz .card-ico{background:rgba(34,197,94,.16);border-color:rgba(74,222,128,.34);color:#4ADE80}
+
+/* Roadmap */
+.road{display:grid;gap:14px;max-width:840px}
+.road-item{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:22px 24px;background:var(--card);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--line);border-radius:20px;align-items:center;box-shadow:var(--shadow);transition:border-color .22s ease,transform .22s ease}
+.road-item:hover{border-color:rgba(22,163,74,.45);transform:translateX(4px)}
+.road-left{display:flex;flex-direction:column;gap:6px}
+.road-left b{font-family:Sora;color:var(--ink);font-size:1.02rem}
+.road-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;font:700 .7rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:4px 11px;border-radius:980px}
+.road-badge.live{background:rgba(22,163,74,.14);color:var(--green);border:1px solid rgba(22,163,74,.34)}
+.road-badge.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulseDot 1.6s infinite}
+.road-badge.next{background:var(--glass-input);color:var(--mute);border:1px solid var(--line)}
+
+/* Form */
+form{display:grid;gap:15px;background:var(--card);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--glass-input);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);width:100%;transition:border-color .2s ease,box-shadow .2s ease}
+input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(22,163,74,.16);outline:none}
+textarea{min-height:92px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.toast-ok{display:none;padding:13px 15px;border-radius:12px;background:rgba(22,163,74,.14);border:1px solid rgba(22,163,74,.38);color:var(--ink);font-size:.9rem;font-weight:600}
+.toast-ok.show{display:block}
+
+/* 6. Expanded Rich Corporate Footer */
+footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B8;padding:64px 0 36px;font-size:.93rem}
+.footer-grid{display:grid;grid-template-columns:1.35fr .85fr .85fr 1.15fr;gap:36px;padding-bottom:42px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .brand-ur{color:#FFFFFF}
+.footer-brand .brand-driver{color:#22C55E}
+.footer-brand .brand-sub{color:#94A3B8}
+.footer-desc{margin:16px 0 20px;color:#94A3B8;font-size:.92rem;line-height:1.6;max-width:34ch}
+.footer-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:980px;background:rgba(34,197,94,.12);border:1px solid rgba(74,222,128,.28);color:#4ADE80;font:600 .78rem Sora,sans-serif}
+.footer-col h4{color:#FFFFFF;font:600 .86rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:0 0 16px}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer-links a{text-decoration:none;color:#94A3B8;transition:color .2s ease}
+.footer-links a:hover{color:#22C55E}
+.footer-contact-list{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.footer-contact-list li{display:flex;align-items:flex-start;gap:11px;color:#CBD5E1;font-size:.92rem}
+.footer-contact-list svg{color:#22C55E;flex-shrink:0;margin-top:3px}
+.footer-contact-list a{text-decoration:none;color:#FFFFFF;font-weight:600;transition:color .2s ease}
+.footer-contact-list a:hover{color:#22C55E}
+.footer-bottom{padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:.85rem;color:#64748B}
+.footer-bottom b{color:#CBD5E1;font-family:Sora}
+.replay-link{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#E2E8F0;font:600 .8rem Sora,sans-serif;padding:8px 15px;border-radius:980px;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.replay-link:hover{border-color:#22C55E;background:rgba(34,197,94,.16);color:#fff}
+
+/* Scroll Reveal */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+@media (max-width:920px){
+  nav ul{display:none}
+  .menu-btn{display:grid}
+  .hero .wrap,.two,.visual-banner{grid-template-columns:1fr;gap:32px}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .road-item{grid-template-columns:1fr;gap:8px}
+  section{padding:68px 0}
+}
+@media (max-width:560px){
+  .row,.footer-grid{grid-template-columns:1fr}
+  .trust .wrap{grid-template-columns:1fr}
+  .fleet-stage{grid-template-columns:1fr}
+  .studio-car-render{width:100%;justify-content:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .logo-halo,.logo-ring-draw,.logo-coupe-glide,.dot,.route-line,.orb{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Ambient Mesh Lighting -->
+<div class="ambient-mesh" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<!-- 1. APPLE-STYLE SPLASH PRELOADER WITH OFFICIAL URDRIVER EMBLEM -->
+<div id="preloader" role="status" aria-label="Loading URDRIVER">
+  <div class="loader-stage">
+    <div class="logo-emblem-wrap">
+      <div class="logo-halo"></div>
+      <img src="assets/favicon-192.png" alt="URDRIVER Logo" width="100" height="100" style="border-radius:50%;object-fit:cover;box-shadow:0 12px 32px rgba(0,0,0,.45);">
+    </div>
+
+    <div class="loader-wordmark"><span class="w-ur">UR</span><span class="w-dr">DRIVER</span></div>
+    <div class="loader-sub">by SAIQ MOBILITY</div>
+
+    <div class="prog-track"><div class="prog-fill" id="load-fill"></div></div>
+    <div class="prog-caption" id="load-status">Initializing yourdriver.in...</div>
+    <button type="button" class="skip-btn" onclick="finishPreloader()">Skip &rarr;</button>
+  </div>
+</div>
+
+<!-- 2. STICKY FROSTED-GLASS NAVIGATION HEADER WITH OFFICIAL LOGO -->
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top" aria-label="URDRIVER by SAIQ MOBILITY home">
+  <img src="assets/favicon-192.png" alt="URDRIVER Logo" width="44" height="44" style="border-radius:50%;object-fit:contain;flex-shrink:0;">
+  <span class="brand-wordmark">
+    <span class="brand-title"><span class="brand-ur">UR</span><span class="brand-driver">DRIVER</span></span>
+    <span class="brand-sub">by SAIQ MOBILITY</span>
+  </span>
+</a>
+
+<nav aria-label="Main"><ul>
+<li><a href="#services">Services</a></li><li><a href="#individuals">For individuals</a></li><li><a href="#business">For business</a></li><li><a href="#about">About</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+
+<div class="nav-actions">
+<button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+</button>
+<a class="btn" href="#contact">Notify me at launch</a>
+<button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+</div>
+</div>
+<div class="mobile-drawer" id="mobile-drawer">
+  <ul>
+    <li><a href="#services" onclick="closeDrawer()">Services</a></li>
+    <li><a href="#individuals" onclick="closeDrawer()">For individuals</a></li>
+    <li><a href="#business" onclick="closeDrawer()">For business</a></li>
+    <li><a href="#about" onclick="closeDrawer()">About</a></li>
+    <li><a href="#roadmap" onclick="closeDrawer()">Roadmap</a></li>
+    <li><a href="#contact" onclick="closeDrawer()">Contact &amp; Early Access</a></li>
+  </ul>
+</div>
+</header>
+
+<main id="top">
+<!-- 3. APPLE-INSPIRED HERO & STUDIO VEHICLE PANEL -->
+<section class="hero">
+<div class="wrap">
+<div>
+<div class="status"><span class="dot"></span>Pilot launching soon in Tamil Nadu &amp; Pondicherry</div>
+<h1>Vetted drivers, matched to your vehicle and your journey.</h1>
+<p class="lead">URDRIVER by SAIQ MOBILITY supplies professional drivers on demand to individuals and businesses, with drivers who know the local routes and speak the local language.</p>
+<div class="cta">
+  <a class="btn" href="#contact">Join Early Access</a>
+  <a class="btn alt" href="#business">Get a business quote</a>
+</div>
+<div class="hero-badges">
+  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Driver app launching soon</span>
+  <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Headquartered in Chennai</span>
+</div>
+</div>
+
+<aside class="panel" aria-label="Booking options and vehicle studio">
+<div class="panel-top">
+  <h3>Five ways to book</h3>
+  <span class="stage-pill">Coming Soon</span>
+</div>
+<ul>
+<li><span>Hourly</span><span>Errands, meetings, city travel</span></li>
+<li><span>Daily</span><span>Morning routine to late night</span></li>
+<li><span>Outstation</span><span>Multi-day intercity trips</span></li>
+<li><span>Round-trip</span><span>Same-day return</span></li>
+<li><span>One-way drop</span><span>Point to point</span></li>
+</ul>
+
+<!-- Upgraded Multi-Layered Studio Vehicle Showcase -->
+<div class="fleet-box">
+  <div class="fleet-tabs" role="tablist" aria-label="Vehicle classes">
+    <button type="button" class="fleet-tab active" onclick="selectFleet('hatchback', this)">Hatchback</button>
+    <button type="button" class="fleet-tab" onclick="selectFleet('sedan', this)">Sedan</button>
+    <button type="button" class="fleet-tab" onclick="selectFleet('suv', this)">SUV</button>
+    <button type="button" class="fleet-tab" onclick="selectFleet('luxury', this)">Luxury</button>
+  </div>
+  <div class="fleet-stage">
+    <div class="fleet-meta">
+      <b id="fleet-title">Hatchback Drivers</b>
+      <span id="fleet-desc">Agile city errands, daily commutes &amp; quick drops.</span>
+      <div class="trans-tags"><em>Automatic</em><em>Manual</em></div>
+    </div>
+    <div id="fleet-svg" class="studio-car-render" aria-hidden="true"></div>
+  </div>
+</div>
+</aside>
+</div>
+</section>
+
+<!-- 4. TRUST STRIP -->
+<div class="trust"><div class="wrap">
+<div class="trust-item">
+  <div class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+  <div><b>Vetted drivers</b><span>Recruited against clear vetting standards</span></div>
+</div>
+<div class="trust-item">
+  <div class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.5 11L3.5 9M14.5 11L20.5 9"/></svg></div>
+  <div><b>Matched to the job</b><span>Right driver for the vehicle type</span></div>
+</div>
+<div class="trust-item">
+  <div class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+  <div><b>Local knowledge</b><span>Familiar with routes and language</span></div>
+</div>
+<div class="trust-item">
+  <div class="trust-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div>
+  <div><b>Transparent pricing</b><span>Flexible and clear</span></div>
+</div>
+</div></div>
+
+<!-- 5. ABOUT SECTION -->
+<section id="about" class="reveal">
+<div class="wrap two">
+<div>
+<span class="eyebrow">Who we are</span>
+<h2>One platform for individuals and businesses</h2>
+<p class="lead">URDRIVER is the driver-on-demand brand of SAIQ MOBILITY. A customer books a driver for a set duration, and the driver takes over the vehicle or the journey from there.</p>
+<p>We serve two markets through one scalable framework: individual customers who want flexible transport without owning a driver, and business partners who need drivers at scale, on contract or on demand.</p>
+
+<div class="illus-card" aria-label="Tamil Nadu and Pondicherry regional network">
+  <svg width="100%" height="126" viewBox="0 0 460 126" fill="none">
+    <path d="M44 88 C145 24, 305 24, 412 84" stroke="#16A34A" stroke-width="2.5" class="route-line"/>
+    <g transform="translate(44,88)">
+      <circle r="7" fill="#16A34A"/><circle r="13" stroke="#16A34A" stroke-opacity=".35" stroke-width="2"/>
+      <text x="0" y="26" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="currentColor">Chennai HQ</text>
+    </g>
+    <g transform="translate(174,44)">
+      <circle r="6" fill="#16A34A"/>
+      <text x="0" y="-14" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="currentColor">Pondicherry</text>
+    </g>
+    <g transform="translate(296,46)">
+      <circle r="6" fill="#16A34A"/>
+      <text x="0" y="-14" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="currentColor">Trichy &amp; Madurai</text>
+    </g>
+    <g transform="translate(412,84)">
+      <circle r="7" fill="#16A34A"/><circle r="13" stroke="#16A34A" stroke-opacity=".35" stroke-width="2"/>
+      <text x="0" y="26" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="currentColor">Coimbatore</text>
+    </g>
+  </svg>
+</div>
+</div>
+<ul class="ticks">
+<li>Professional drivers across Tamil Nadu and Pondicherry</li>
+<li>Available 24/7 for any journey</li>
+<li>Passenger vehicles first, loading vehicles planned for later</li>
+<li>Custom driver arrangements beyond standard packages</li>
+</ul>
+</div>
+</section>
+
+<!-- 6. SERVICES -->
+<section id="services" class="soft reveal">
+<div class="wrap">
+<span class="eyebrow">What we do</span>
+<h2>Services</h2>
+<p class="lead">Pick the booking model that fits the trip. Every service is available across vehicle classes.</p>
+<div class="grid g5">
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg></div>
+  <h3>Hourly packages</h3><p>A dedicated driver for errands, meetings or city travel.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+  <h3>Daily drivers</h3><p>Full-day availability, from morning routines to late-night returns.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><polyline points="14 7 21 7 21 14"/></svg></div>
+  <h3>Outstation trips</h3><p>Multi-day intercity travel with route-familiar drivers.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+  <h3>Round-trip</h3><p>Same-day return journeys, with the driver staying throughout.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+  <h3>One-way drop</h3><p>Point-to-point transport with no return obligation.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 7. HOW IT WORKS -->
+<section id="how" class="reveal">
+<div class="wrap">
+<span class="eyebrow">Simple experience</span>
+<h2>How it works</h2>
+<div class="steps">
+<div class="card"><h3>Choose your service</h3><p>Select hourly, daily, outstation, round-trip or one-way, and your vehicle type.</p></div>
+<div class="card"><h3>Get matched</h3><p>We assign a vetted driver suited to your vehicle and route.</p></div>
+<div class="card"><h3>Travel with ease</h3><p>The driver takes the wheel for the duration you booked.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 8. FOR INDIVIDUALS -->
+<section id="individuals" class="soft reveal">
+<div class="wrap">
+<div class="two">
+<div>
+<span class="eyebrow">B2C Mobility</span>
+<h2>For individuals and families</h2>
+<p class="lead">Flexible, reliable transport without the need to employ a driver full time.</p>
+<a class="btn" href="#contact">Notify me at launch</a>
+</div>
+<ul class="ticks">
+<li><b>Errands and city travel:</b> hourly rentals with a dedicated driver</li>
+<li><b>Intercity journeys:</b> experienced, route-familiar drivers</li>
+<li><b>Same-day returns:</b> the driver stays with you</li>
+<li><b>Personal and family use:</b> daily drivers on your schedule</li>
+<li><b>Your choice of vehicle:</b> hatchback, sedan, SUV or luxury, automatic or manual</li>
+</ul>
+</div>
+
+<div class="visual-banner">
+  <div class="visual-banner-media">
+    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=80" alt="Professional driver at the wheel of a modern passenger car" loading="lazy" onerror="this.style.display='none'">
+  </div>
+  <div class="visual-banner-body">
+    <span class="stage-pill" style="width:fit-content;margin-bottom:12px">Pre-Launch Priority</span>
+    <h3>Your car, driven safely by vetted professionals</h3>
+    <p>We are finalising our driver recruitment pipeline and mobile app in the coming weeks. Register your interest today to be first in line when bookings open across Tamil Nadu &amp; Pondicherry.</p>
+    <div><a class="btn" href="#contact">Join the early-access list</a></div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- 9. FOR BUSINESS -->
+<section id="business" class="biz reveal">
+<div class="wrap">
+<span class="eyebrow" style="color:#4ADE80">Enterprise &amp; B2B</span>
+<h2>For business</h2>
+<p class="lead">Drivers at scale, on contract or on demand, matched to your vehicle type and requirements.</p>
+<div class="grid g3">
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+  <h3>Service centres and yards</h3><p>Pickup and drop, and yard operations for showrooms and automotive hubs.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v-5l-2-5H7L5 12v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></div>
+  <h3>Car dealers</h3><p>Vehicle delivery and collection that keeps customer cars moving.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div>
+  <h3>Car rental companies</h3><p>Drivers for vehicle movement and customer pickup and drop.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+  <h3>Fleet management companies</h3><p>Drivers supplied to fleet owners based on their requirements.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+  <h3>Valet and event venues</h3><p>Trained, uniformed valet drivers for events, hotels and premium venues.</p>
+</div>
+<div class="card">
+  <div class="card-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+  <h3>Corporate and tour operators</h3><p>Corporate travel drivers, and drivers for passenger vehicles of tour operators.</p>
+</div>
+</div>
+<div style="margin-top:40px;display:grid;gap:12px">
+<h3 style="margin:0">Tailor-made mobility solutions</h3>
+<p style="margin:0;color:var(--on-navy-m)">Needs that don’t fit a standard package? We build custom driver arrangements around your routes, vehicles, hours and how the work changes over time. Available to businesses and individuals.</p>
+<div style="margin-top:6px"><a class="btn" href="#contact">Request a custom arrangement</a></div>
+</div>
+</div>
+</section>
+
+<!-- 10. ROADMAP -->
+<section id="roadmap" class="reveal">
+<div class="wrap">
+<span class="eyebrow">Milestones</span>
+<h2>Where we are headed</h2>
+<p class="lead">URDRIVER is in its early stage. This is our plan to launch.</p>
+<div class="road">
+<div class="road-item">
+  <div class="road-left"><b>Driver pool</b><span class="road-badge live">In Progress</span></div>
+  <span>Finalise the recruitment pipeline and vetting standards for a trustworthy driver pool.</span>
+</div>
+<div class="road-item">
+  <div class="road-left"><b>Platform</b><span class="road-badge live">In Progress</span></div>
+  <span>Launch the booking platform for individual users and business partners.</span>
+</div>
+<div class="road-item">
+  <div class="road-left"><b>Partnerships</b><span class="road-badge next">Upcoming</span></div>
+  <span>Partner with showrooms, service centres, dealers, rental and fleet companies, corporates, tour operators and event venues.</span>
+</div>
+<div class="road-item">
+  <div class="road-left"><b>Pilot and growth</b><span class="road-badge next">Upcoming</span></div>
+  <span>Launch with passenger vehicles in key markets, refine, then scale and add loading vehicles.</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 11. CONTACT & WHATSAPP FORM -->
+<section id="contact" class="soft reveal">
+<div class="wrap two">
+<div>
+<span class="eyebrow">Get in touch</span>
+<h2>Talk to us</h2>
+<p class="lead">Tell us what you need and we’ll get back to you. Drivers and business partners are welcome too.</p>
+<ul class="ticks">
+<li>Serving Tamil Nadu and Pondicherry</li>
+<li>Booking support 24/7</li>
+<li>Individuals, businesses and driver applicants</li>
+</ul>
+</div>
+<form id="f">
+<div class="row">
+<label>Name<input name="n" required autocomplete="name" placeholder="Your full name"></label>
+<label>Phone<input name="p" type="tel" required autocomplete="tel" placeholder="+91 94444 73305"></label>
+</div>
+<label>I am a<select name="t"><option>Individual customer</option><option>Business partner</option><option>Driver looking for work</option></select></label>
+<label>Service needed<select name="s"><option>Notify me when app launches</option><option>Hourly</option><option>Daily driver</option><option>Outstation</option><option>Round-trip</option><option>One-way drop</option><option>Custom arrangement</option></select></label>
+<label>Details<textarea name="m" placeholder="Date, city, vehicle type, or your business needs"></textarea></label>
+<div class="form-actions">
+  <button class="btn" type="submit">Send on WhatsApp</button>
+  <button class="btn alt" type="button" id="waitlist-btn">Save launch reminder</button>
+</div>
+<div id="toast-ok" class="toast-ok" role="status"></div>
+<small id="msg" style="color:var(--mute)"></small>
+</form>
+</div>
+</section>
+</main>
+
+<!-- 12. EXPANDED RICH CORPORATE FOOTER WITH OFFICIAL LOGO, CHENNAI HQ, PHONE & EMAIL -->
+<footer>
+<div class="wrap">
+  <div class="footer-grid">
+    <!-- Column 1: Official Logo + Brand Summary -->
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="URDRIVER by SAIQ MOBILITY home">
+        <img src="assets/favicon-192.png" alt="URDRIVER Logo" width="48" height="48" style="border-radius:50%;object-fit:contain;flex-shrink:0;">
+        <span class="brand-wordmark">
+          <span class="brand-title"><span class="brand-ur">UR</span><span class="brand-driver">DRIVER</span></span>
+          <span class="brand-sub">by SAIQ MOBILITY</span>
+        </span>
+      </a>
+      <p class="footer-desc">Vetted, professional drivers on demand for individual car owners and enterprise partners across Tamil Nadu and Pondicherry.</p>
+      <span class="footer-pill"><span class="dot" style="width:7px;height:7px"></span> Pilot Launching Soon · yourdriver.in</span>
+    </div>
+
+    <!-- Column 2: Platform Links -->
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <ul class="footer-links">
+        <li><a href="#services">Booking Services</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#individuals">For Individuals &amp; Families</a></li>
+        <li><a href="#business">Enterprise &amp; B2B</a></li>
+        <li><a href="#roadmap">Launch Roadmap</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Vehicle Classes & Models -->
+    <div class="footer-col">
+      <h4>Fleet &amp; Models</h4>
+      <ul class="footer-links">
+        <li><a href="#services">Hourly &amp; Daily Drivers</a></li>
+        <li><a href="#services">Outstation &amp; Round-Trip</a></li>
+        <li><a href="#services">One-Way Vehicle Drop</a></li>
+        <li><a href="#business">Tailor-Made Solutions</a></li>
+        <li><a href="#contact">Driver Recruitment</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Headquarters & Direct Contact -->
+    <div class="footer-col">
+      <h4>Headquarters &amp; Contact</h4>
+      <ul class="footer-contact-list">
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><strong style="color:#fff;display:block">Headquarters</strong>Chennai, Tamil Nadu, India</div>
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><strong style="color:#fff;display:block">Contact No</strong><a href="tel:+919444473305">+91 9444473305</a></div>
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+          <div><strong style="color:#fff;display:block">Email</strong><a href="mailto:support@urdriver.in">support@urdriver.in</a></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>&copy; 2026 <b>SAIQ MOBILITY</b>. All rights reserved. · URDRIVER (yourdriver.in)</div>
+    <button type="button" class="replay-link" onclick="replayPreloader()">&#9654; Replay intro</button>
+  </div>
+</div>
+</footer>
+
+<script>
+// 1. Minimal Apple-Style Splash Preloader Controller
+var loaderTimer = null;
+function startPreloader() {
+  var el = document.getElementById("preloader");
+  var fill = document.getElementById("load-fill");
+  var st = document.getElementById("load-status");
+  if (loaderTimer) clearInterval(loaderTimer);
+  el.classList.remove("hide");
+  var v = 0;
+  fill.style.width = "0%";
+  st.textContent = "Initializing yourdriver.in...";
+  loaderTimer = setInterval(function() {
+    v += Math.floor(Math.random() * 18) + 12;
+    if (v >= 100) {
+      v = 100;
+      clearInterval(loaderTimer);
+      st.textContent = "URDRIVER by SAIQ MOBILITY · Chennai";
+      setTimeout(finishPreloader, 300);
+    } else if (v > 50) {
+      st.textContent = "Driver app in active development...";
+    }
+    fill.style.width = v + "%";
+  }, 130);
+}
+function finishPreloader() {
+  if (loaderTimer) clearInterval(loaderTimer);
+  document.getElementById("preloader").classList.add("hide");
+}
+function replayPreloader() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  startPreloader();
+}
+window.addEventListener("load", startPreloader);
+
+// 2. High-Craft Multi-Layered Automotive Studio Vector Renders
+var fleetData = {
+  hatchback: {
+    title: "Hatchback Drivers",
+    desc: "Agile city errands, daily commutes & quick drops.",
+    svg: '<svg width="148" height="68" viewBox="0 0 180 82" fill="none">' +
+      '<defs>' +
+        '<linearGradient id="hbBody" x1="20" y1="22" x2="160" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset="0.55" stop-color="#CBD5E1"/><stop offset="1" stop-color="#64748B"/></linearGradient>' +
+        '<linearGradient id="hbGlass" x1="56" y1="22" x2="128" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#09111E"/><stop offset="1" stop-color="#1E3A5F"/></linearGradient>' +
+        '<radialGradient id="groundGlow" cx="90" cy="67" rx="74" ry="7" gradientUnits="userSpaceOnUse"><stop stop-color="#020617" stop-opacity="0.75"/><stop offset="1" stop-color="#020617" stop-opacity="0"/></radialGradient>' +
+      '</defs>' +
+      '<ellipse cx="90" cy="67" rx="74" ry="6.5" fill="url(#groundGlow)"/>' +
+      '<path d="M22 56L26 39L55 21H108L137 36L157 42C160 43 162 46 162 50V56H22Z" fill="url(#hbBody)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1"/>' +
+      '<path d="M58 24H105L129 37H46L58 24Z" fill="url(#hbGlass)" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="0.9"/>' +
+      '<line x1="84" y1="24" x2="82" y2="37" stroke="#0F1E36" stroke-width="2.2"/>' +
+      '<path d="M32 45C62 43 114 43 152 46" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round"/>' +
+      '<path d="M149 44L160 46.5L158 50L148 48Z" fill="#4ADE80"/>' +
+      '<path d="M24 41L31 42L29 47L23 46Z" fill="#EF4444"/>' +
+      '<g transform="translate(50,56)"><circle r="11.5" fill="#090F1C" stroke="#334155" stroke-width="1.5"/><circle r="7.2" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7V7M-7 0H7M-5-5L5 5M-5 5L5-5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.3" fill="#22C55E"/></g>' +
+      '<g transform="translate(134,56)"><circle r="11.5" fill="#090F1C" stroke="#334155" stroke-width="1.5"/><circle r="7.2" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7V7M-7 0H7M-5-5L5 5M-5 5L5-5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.3" fill="#22C55E"/></g>' +
+    '</svg>'
+  },
+  sedan: {
+    title: "Sedan Drivers",
+    desc: "Executive business travel, airport drops & outstation comfort.",
+    svg: '<svg width="148" height="68" viewBox="0 0 180 82" fill="none">' +
+      '<defs>' +
+        '<linearGradient id="sdBody" x1="14" y1="22" x2="168" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset="0.52" stop-color="#CBD5E1"/><stop offset="1" stop-color="#64748B"/></linearGradient>' +
+        '<linearGradient id="sdGlass" x1="52" y1="22" x2="128" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#09111E"/><stop offset="1" stop-color="#1E3A5F"/></linearGradient>' +
+      '</defs>' +
+      '<ellipse cx="90" cy="67" rx="79" ry="6.5" fill="#020617" fill-opacity="0.5"/>' +
+      '<path d="M14 56L22 39L52 22H106L134 36L164 42C167 43 169 46 169 50V56H14Z" fill="url(#sdBody)" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>' +
+      '<path d="M55 25H103L126 37H44L55 25Z" fill="url(#sdGlass)" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="0.9"/>' +
+      '<line x1="82" y1="25" x2="80" y2="37" stroke="#0F1E36" stroke-width="2.2"/>' +
+      '<path d="M24 45C60 43 118 43 160 46" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round"/>' +
+      '<path d="M155 44L167 46.5L165 50L154 48Z" fill="#4ADE80"/>' +
+      '<path d="M16 41L24 42L22 47L15 46Z" fill="#EF4444"/>' +
+      '<g transform="translate(45,56)"><circle r="11.5" fill="#090F1C" stroke="#334155" stroke-width="1.5"/><circle r="7.2" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7V7M-7 0H7M-5-5L5 5M-5 5L5-5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.3" fill="#22C55E"/></g>' +
+      '<g transform="translate(139,56)"><circle r="11.5" fill="#090F1C" stroke="#334155" stroke-width="1.5"/><circle r="7.2" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7V7M-7 0H7M-5-5L5 5M-5 5L5-5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.3" fill="#22C55E"/></g>' +
+    '</svg>'
+  },
+  suv: {
+    title: "SUV Drivers",
+    desc: "Family road trips, multi-day intercity & highway journeys.",
+    svg: '<svg width="148" height="68" viewBox="0 0 180 82" fill="none">' +
+      '<defs>' +
+        '<linearGradient id="svBody" x1="16" y1="16" x2="166" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset="0.52" stop-color="#CBD5E1"/><stop offset="1" stop-color="#64748B"/></linearGradient>' +
+        '<linearGradient id="svGlass" x1="46" y1="19" x2="132" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#09111E"/><stop offset="1" stop-color="#1E3A5F"/></linearGradient>' +
+      '</defs>' +
+      '<ellipse cx="90" cy="68" rx="77" ry="6.5" fill="#020617" fill-opacity="0.52"/>' +
+      '<path d="M18 55L22 26L46 17H116L139 32L161 38C164 39 166 42 166 46V55H18Z" fill="url(#svBody)" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>' +
+      '<line x1="48" y1="15" x2="112" y2="15" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>' +
+      '<path d="M48 20H113L132 33H36L48 20Z" fill="url(#svGlass)" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="0.9"/>' +
+      '<line x1="76" y1="20" x2="75" y2="33" stroke="#0F1E36" stroke-width="2.2"/>' +
+      '<line x1="102" y1="20" x2="101" y2="33" stroke="#0F1E36" stroke-width="2.2"/>' +
+      '<path d="M152 40L164 42.5L162 46.5L151 44.5Z" fill="#4ADE80"/>' +
+      '<path d="M19 34L26 35L25 41L18 40Z" fill="#EF4444"/>' +
+      '<g transform="translate(47,56)"><circle r="12.5" fill="#090F1C" stroke="#334155" stroke-width="1.6"/><circle r="7.8" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7.5V7.5M-7.5 0H7.5M-5.5-5.5L5.5 5.5M-5.5 5.5L5.5-5.5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.5" fill="#22C55E"/></g>' +
+      '<g transform="translate(137,56)"><circle r="12.5" fill="#090F1C" stroke="#334155" stroke-width="1.6"/><circle r="7.8" fill="#1E293B" stroke="#CBD5E1" stroke-width="1.3"/><path d="M0-7.5V7.5M-7.5 0H7.5M-5.5-5.5L5.5 5.5M-5.5 5.5L5.5-5.5" stroke="#94A3B8" stroke-width="1.1"/><circle r="2.5" fill="#22C55E"/></g>' +
+    '</svg>'
+  },
+  luxury: {
+    title: "Luxury & Chauffeur Drivers",
+    desc: "White-glove etiquette for premium sedans, hotels & VIP events.",
+    svg: '<svg width="148" height="68" viewBox="0 0 180 82" fill="none">' +
+      '<defs>' +
+        '<linearGradient id="lxBody" x1="10" y1="22" x2="172" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#334155"/><stop offset="0.48" stop-color="#0F172A"/><stop offset="1" stop-color="#020617"/></linearGradient>' +
+        '<linearGradient id="lxGlass" x1="50" y1="22" x2="130" y2="39" gradientUnits="userSpaceOnUse"><stop stop-color="#1E293B"/><stop offset="1" stop-color="#09111E"/></linearGradient>' +
+      '</defs>' +
+      '<ellipse cx="90" cy="67" rx="82" ry="6.5" fill="#020617" fill-opacity="0.6"/>' +
+      '<path d="M10 56L19 39L50 22H110L138 36L168 42C171 43 172 46 172 50V56H10Z" fill="url(#lxBody)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.1"/>' +
+      '<path d="M53 25H107L130 37H42L53 25Z" fill="url(#lxGlass)" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="0.9"/>' +
+      '<line x1="83" y1="25" x2="81" y2="37" stroke="#CBD5E1" stroke-opacity="0.5" stroke-width="1.8"/>' +
+      '<path d="M20 45C60 43 122 43 164 46" stroke="#4ADE80" stroke-width="1.6" stroke-linecap="round"/>' +
+      '<path d="M158 44L170 46.5L168 50L157 48Z" fill="#4ADE80"/>' +
+      '<path d="M12 41L21 42L19 47L11 46Z" fill="#EF4444"/>' +
+      '<g transform="translate(43,56)"><circle r="11.5" fill="#090F1C" stroke="#4ADE80" stroke-width="1.3"/><circle r="7.5" fill="#1E293B" stroke="#F8FAFC" stroke-width="1.2"/><path d="M0-7.5V7.5M-7.5 0H7.5M-5.5-5.5L5.5 5.5M-5.5 5.5L5.5-5.5" stroke="#E2E8F0" stroke-width="1.1"/><circle r="2.4" fill="#22C55E"/></g>' +
+      '<g transform="translate(141,56)"><circle r="11.5" fill="#090F1C" stroke="#4ADE80" stroke-width="1.3"/><circle r="7.5" fill="#1E293B" stroke="#F8FAFC" stroke-width="1.2"/><path d="M0-7.5V7.5M-7.5 0H7.5M-5.5-5.5L5.5 5.5M-5.5 5.5L5.5-5.5" stroke="#E2E8F0" stroke-width="1.1"/><circle r="2.4" fill="#22C55E"/></g>' +
+    '</svg>'
+  }
+};
+
+function selectFleet(type, btn) {
+  if (btn) {
+    document.querySelectorAll(".fleet-tab").forEach(function(b) { b.classList.remove("active"); });
+    btn.classList.add("active");
+  }
+  var stage = document.getElementById("fleet-svg");
+  stage.style.opacity = "0";
+  stage.style.transform = "translateX(8px)";
+  setTimeout(function() {
+    document.getElementById("fleet-title").textContent = fleetData[type].title;
+    document.getElementById("fleet-desc").textContent = fleetData[type].desc;
+    stage.innerHTML = fleetData[type].svg;
+    stage.style.opacity = "1";
+    stage.style.transform = "translateX(0)";
+  }, 130);
+}
+document.getElementById("fleet-svg").innerHTML = fleetData.hatchback.svg;
+
+// 3. Light / Dark Theme Toggle & Mobile Menu Drawer
+document.getElementById("theme-toggle").addEventListener("click", function() {
+  var root = document.documentElement;
+  var isDark = root.getAttribute("data-theme") === "dark" || (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.setAttribute("data-theme", isDark ? "light" : "dark");
+});
+var menuBtn = document.getElementById("menu-toggle");
+var drawer = document.getElementById("mobile-drawer");
+menuBtn.addEventListener("click", function() {
+  var open = drawer.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+});
+function closeDrawer() {
+  drawer.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded", "false");
+}
+
+// 4. Scroll Reveal Observer
+var revObs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) e.target.classList.add("in");
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll(".reveal").forEach(function(el) { revObs.observe(el); });
+
+// 5. WhatsApp Lead Capture (+91 9444473305) + Instant Launch Reminder
+var WA = "919444473305";
+document.getElementById("f").addEventListener("submit", function(e) {
+  e.preventDefault();
+  var d = new FormData(e.target);
+  var t = "Hello URDRIVER,\nName: " + d.get("n") + "\nPhone: " + d.get("p") + "\nI am a: " + d.get("t") + "\nService: " + d.get("s") + "\nDetails: " + (d.get("m") || "-");
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+});
+
+document.getElementById("waitlist-btn").addEventListener("click", function() {
+  var form = document.getElementById("f");
+  if (!form.reportValidity()) return;
+  var d = new FormData(form);
+  try {
+    var list = JSON.parse(localStorage.getItem("urdriver_early_access") || "[]");
+    list.push({ name: d.get("n"), phone: d.get("p"), role: d.get("t"), service: d.get("s"), details: d.get("m"), at: new Date().toISOString() });
+    localStorage.setItem("urdriver_early_access", JSON.stringify(list));
+  } catch (err) {}
+  var toast = document.getElementById("toast-ok");
+  toast.textContent = "Thank you, " + d.get("n") + "! Your early-access reminder is saved. We will notify you on " + d.get("p") + " as soon as the URDRIVER app launches.";
+  toast.classList.add("show");
+});
+</script>
+</body>
+</html>
