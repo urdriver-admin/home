@@ -54,12 +54,17 @@ section{padding:96px 0;position:relative}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 
 /* Official Brand Logo Lockup Styling */
-.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand-wordmark{display:flex;flex-direction:column;line-height:1}
-.brand-title{font:700 1.24rem/1 Sora,-apple-system,sans-serif;letter-spacing:.03em;display:flex;align-items:center}
-.brand-ur{color:var(--ink)}
-.brand-driver{color:var(--green)}
-.brand-sub{font:600 .66rem/1 "Nunito Sans",sans-serif;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.brand{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;gap:3px}
+.brand-logo-img{height:38px;width:auto;display:block;object-fit:contain}
+.logo-dark{display:none}
+.logo-light{display:block}
+:root[data-theme="dark"] .logo-light{display:none}
+:root[data-theme="dark"] .logo-dark{display:block}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .logo-light{display:none}
+  :root:not([data-theme="light"]) .logo-dark{display:block}
+}
+.brand-sub{font:600 .64rem/1 "Nunito Sans",sans-serif;color:var(--mute);letter-spacing:.09em;text-transform:uppercase;padding-left:46px}
 
 /* 1. Apple-Style Minimal Splash Preloader with Official URDRIVER Logo */
 #preloader{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at 50% 38%,rgba(22,163,74,.14),transparent 54%),#070D19;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;transition:opacity .7s cubic-bezier(.16,1,.3,1),visibility .7s ease}
@@ -275,7 +280,7 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
     <div class="loader-sub">by SAIQ MOBILITY</div>
 
     <div class="prog-track"><div class="prog-fill" id="load-fill"></div></div>
-    <div class="prog-caption" id="load-status">Initializing yourdriver.in...</div>
+    <div class="prog-caption" id="load-status">Initializing URDRIVER...</div>
     <button type="button" class="skip-btn" onclick="finishPreloader()">Skip &rarr;</button>
   </div>
 </div>
@@ -284,11 +289,9 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
 <header>
 <div class="wrap nav">
 <a class="brand" href="#top" aria-label="URDRIVER by SAIQ MOBILITY home">
-  <img src="assets/favicon-192.png" alt="URDRIVER Logo" width="44" height="44" style="border-radius:50%;object-fit:contain;flex-shrink:0;">
-  <span class="brand-wordmark">
-    <span class="brand-title"><span class="brand-ur">UR</span><span class="brand-driver">DRIVER</span></span>
-    <span class="brand-sub">by SAIQ MOBILITY</span>
-  </span>
+  <img src="assets/logo.png" alt="URDRIVER" class="brand-logo-img logo-light">
+  <img src="assets/logo-dark.png" alt="URDRIVER" class="brand-logo-img logo-dark">
+  <span class="brand-sub">by SAIQ MOBILITY</span>
 </a>
 
 <nav aria-label="Main"><ul>
@@ -612,14 +615,11 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
     <!-- Column 1: Official Logo + Brand Summary -->
     <div class="footer-brand">
       <a class="brand" href="#top" aria-label="URDRIVER by SAIQ MOBILITY home">
-        <img src="assets/favicon-192.png" alt="URDRIVER Logo" width="48" height="48" style="border-radius:50%;object-fit:contain;flex-shrink:0;">
-        <span class="brand-wordmark">
-          <span class="brand-title"><span class="brand-ur">UR</span><span class="brand-driver">DRIVER</span></span>
-          <span class="brand-sub">by SAIQ MOBILITY</span>
-        </span>
+        <img src="assets/logo-dark.png" alt="URDRIVER by SAIQ MOBILITY" class="brand-logo-img" style="height:44px">
+        <span class="brand-sub" style="color:#94A3B8;padding-left:46px">by SAIQ MOBILITY</span>
       </a>
       <p class="footer-desc">Vetted, professional drivers on demand for individual car owners and enterprise partners across Tamil Nadu and Pondicherry.</p>
-      <span class="footer-pill"><span class="dot" style="width:7px;height:7px"></span> Pilot Launching Soon · yourdriver.in</span>
+      <span class="footer-pill"><span class="dot" style="width:7px;height:7px"></span> Pilot Launching Soon</span>
     </div>
 
     <!-- Column 2: Platform Links -->
@@ -667,8 +667,7 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
   </div>
 
   <div class="footer-bottom">
-    <div>&copy; 2026 <b>SAIQ MOBILITY</b>. All rights reserved. · URDRIVER (yourdriver.in)</div>
-    <button type="button" class="replay-link" onclick="replayPreloader()">&#9654; Replay intro</button>
+    <div>&copy; 2026 <b>SAIQ MOBILITY</b>. All rights reserved.</div>
   </div>
 </div>
 </footer>
@@ -684,7 +683,7 @@ function startPreloader() {
   el.classList.remove("hide");
   var v = 0;
   fill.style.width = "0%";
-  st.textContent = "Initializing yourdriver.in...";
+  st.textContent = "Initializing URDRIVER...";
   loaderTimer = setInterval(function() {
     v += Math.floor(Math.random() * 18) + 12;
     if (v >= 100) {
