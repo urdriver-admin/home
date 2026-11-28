@@ -20,7 +20,7 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#080F1E;--soft:rgba(15,30,54,.48);--ink:#F8FAFC;--mute:#94A3B8;--line:rgba(255,255,255,.11);--card:rgba(20,34,62,.62);--glass-header:rgba(8,15,30,.76);--glass-rim:rgba(255,255,255,.14);--glass-input:rgba(12,22,42,.72);--navy:#132442;--navy2:#1E355E;--green:#22C55E;--green-bright:#4ADE80;--shadow:0 24px 48px -14px rgba(2,6,18,.65),inset 0 1px 0 rgba(255,255,255,.14);color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#080F1E;--soft:rgba(15,30,54,.48);--ink:#F8FAFC;--mute:#94A3B8;--line:rgba(255,255,255,.11);--card:rgba(20,34,62,.62);--glass-header:rgba(8,15,30,.76);--glass-rim:rgba(255,255,255,.14);--glass-input:rgba(12,22,42,.72);--navy:#132442;--navy2:#1E355E;--green:#22C55E;--green-bright:#4ADE80;--shadow:0 24px 48px -14px rgba(2,6,18,.65),inset 0 1px 0 rgba(255,255,255,.14);color-scheme:dark}
 
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));height:100%}
+html{scroll-behavior:smooth;scroll-padding-top:calc(84px + env(safe-area-inset-top,0px));height:100%}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 -apple-system,BlinkMacSystemFont,"Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;transition:background-color .3s ease,color .3s ease}
 
@@ -54,10 +54,10 @@ section{padding:96px 0;position:relative}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 
 /* Official Brand Logo Lockup Styling with 15% opacity background */
-.brand{display:inline-flex;align-items:center;text-decoration:none;background:rgba(22,163,74,.15);border:1px solid rgba(22,163,74,.25);padding:5px 12px;border-radius:14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .22s ease,background .22s ease,border-color .22s ease}
+.brand{display:inline-flex;align-items:center;text-decoration:none;background:rgba(22,163,74,.15);border:1px solid rgba(22,163,74,.25);padding:6px 14px;border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .22s ease,background .22s ease,border-color .22s ease}
 .brand:hover{background:rgba(22,163,74,.22);transform:scale(1.02)}
 :root[data-theme="dark"] .brand{background:rgba(34,197,94,.15);border-color:rgba(74,222,128,.28)}
-.brand-logo-img{height:46px;width:auto;display:block;object-fit:contain}
+.brand-logo-img{height:58px;width:auto;display:block;object-fit:contain}
 .logo-dark{display:none}
 .logo-light{display:block}
 :root[data-theme="dark"] .logo-light{display:none}
@@ -68,7 +68,7 @@ section{padding:96px 0;position:relative}
 }
 
 /* Background Logo Watermark with 15% opacity */
-.hero-watermark{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);width:min(680px,90vw);opacity:0.15;pointer-events:none;z-index:1;user-select:none;transition:opacity .3s ease}
+.hero-watermark{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);width:min(820px,94vw);opacity:0.15;pointer-events:none;z-index:1;user-select:none;transition:opacity .3s ease}
 .hero-watermark img{width:100%;height:auto;display:block;object-fit:contain}
 
 /* 1. Apple-Style Minimal Splash Preloader with Official URDRIVER Logo */
@@ -97,7 +97,7 @@ section{padding:96px 0;position:relative}
 
 /* 2. Frosted Apple-Style Navigation Header */
 header{position:sticky;top:0;z-index:40;background:var(--glass-header);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border-bottom:1px solid var(--line);box-shadow:inset 0 -1px 0 var(--glass-rim);padding-top:env(safe-area-inset-top,0px)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;gap:18px}
 nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;font-weight:600;font-size:.9rem;color:var(--mute);padding:6px 2px;transition:color .2s ease}
 nav a:hover{color:var(--ink)}
@@ -254,9 +254,9 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
 }
 @media (max-width:640px){
   .wrap{padding:0 18px}
-  .nav{height:64px;gap:10px}
-  .brand{padding:4px 8px;border-radius:10px}
-  .brand-logo-img{height:34px}
+  .nav{height:72px;gap:12px}
+  .brand{padding:5px 10px;border-radius:12px}
+  .brand-logo-img{height:44px}
   .hero{padding:42px 0 54px}
   .hero .wrap{gap:28px}
   .hero-watermark{width:92vw;top:32%}
@@ -647,7 +647,7 @@ footer{background:#070D19;border-top:1px solid rgba(255,255,255,.1);color:#94A3B
     <!-- Column 1: Official Logo + Brand Summary -->
     <div class="footer-brand">
       <a class="brand" href="#top" aria-label="URDRIVER home">
-        <img src="assets/logo-dark.png" alt="URDRIVER" class="brand-logo-img" style="height:54px">
+        <img src="assets/logo-dark.png" alt="URDRIVER" class="brand-logo-img" style="height:64px">
       </a>
       <p class="footer-desc">Vetted, professional drivers on demand for individual car owners and enterprise partners across Tamil Nadu and Pondicherry.</p>
       <span class="footer-pill"><span class="dot" style="width:7px;height:7px"></span> Pilot Launching Soon</span>
